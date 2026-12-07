@@ -19,7 +19,7 @@ import com.google.zxing.qrcode.QRCodeWriter;
 public class QrCodeMain {
 
     private static final String API_URL = "http://localhost:8081/api/patients";
-    private static final String PHP_URL = "http://192.168.5.37:8077/patient/";
+    private static final String PHP_URL = "http://192.168.1.185:8077/patient/";
 
     public static void main(String[] args) throws Exception {
         System.out.println("Démarrage du programme...");
